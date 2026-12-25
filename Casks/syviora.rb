@@ -1,8 +1,8 @@
 cask "syviora" do
   arch arm: "arm64"
 
-  version "1.1.0,11"
-  sha256 "5b1f512b201143ace437f597eeb089819b88873afd05c8348e2a3928ea3c5ae3"
+  version "1.1.1,12"
+  sha256 "0843b98299733b9c93b0b65f8f454a829847214f9f0ee7d041706201e6ead8c4"
 
   url "https://github.com/Arconath/syviora-releases/releases/download/v#{version.csv.first}/Syviora-#{version.csv.first}-#{version.csv.second}-#{arch}.dmg",
       verified: "github.com/Arconath/syviora-releases/"
