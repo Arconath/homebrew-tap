@@ -1,13 +1,13 @@
 cask "syviora" do
   arch arm: "arm64"
 
-  version "1.1.1,12"
-  sha256 "0843b98299733b9c93b0b65f8f454a829847214f9f0ee7d041706201e6ead8c4"
+  version "1.2.0,13"
+  sha256 "5998a92651c3bb5f5d69299ba1f4338557859d6ea886980fb208288b0f181446"
 
   url "https://github.com/Arconath/syviora-releases/releases/download/v#{version.csv.first}/Syviora-#{version.csv.first}-#{version.csv.second}-#{arch}.dmg",
       verified: "github.com/Arconath/syviora-releases/"
   name "Syviora"
-  desc "Local-first native macOS control plane for AI, MCP, and developer configs"
+  desc "Edit AI coding tool settings, MCP servers, rules and skills"
   homepage "https://syviora.com/"
 
   auto_updates true
